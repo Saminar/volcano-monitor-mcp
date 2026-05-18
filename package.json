@@ -1,0 +1,22 @@
+{
+  "name": "volcano-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for volcano eruption alerts monitoring",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "volcano-mcp-server": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "xml2js": "^0.6.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
